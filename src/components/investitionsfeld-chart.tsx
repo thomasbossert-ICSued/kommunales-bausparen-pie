@@ -52,13 +52,13 @@ export type InvestitionsfeldChartProps = {
 /* -------------------------------------------------------------------------- */
 
 export const DEFAULT_INVESTITIONSFELDER: InvestitionsfeldSegment[] = [
-  { id: 'feuer',   title: 'Feuerwehr',          sub: '& Sicherheit',   amount: '3,95 M', value: 3.95, color: '#e88a87', colorDark: '#c66f6c', height: 18 },
-  { id: 'verkehr', title: 'Verkehrs\u00ADinfra', sub: 'struktur',      amount: '0,55 M', value: 0.55, color: '#b58592', colorDark: '#946a78', pattern: 'dots',    height: 10 },
-  { id: 'wasser',  title: 'Wasser',             sub: '& Kanal',        amount: '2,01 M', value: 2.01, color: '#8095b4', colorDark: '#647997', height: 14 },
-  { id: 'bildung', title: 'Bildung',            sub: '& Kita',         amount: '—',      value: 0,    color: '#88a89a', colorDark: '#6a8c7e', pattern: 'stripes', height: 8 },
-  { id: 'umwelt',  title: 'Umwelt',             sub: '& Klima',        amount: '—',      value: 0,    color: '#95a37a', colorDark: '#788664', pattern: 'stripes', height: 8 },
-  { id: 'verwalt', title: 'Öffentliche',        sub: 'Verwaltung',     amount: '—',      value: 0,    color: '#b6a786', colorDark: '#968867', height: 8 },
-  { id: 'wohnen',  title: 'Wohnen',             sub: '& Dorf',         amount: '—',      value: 0,    color: '#5a2447', colorDark: '#3e1530', lifted: true, height: 24 },
+  { id: 'wohnen',   title: 'Wohnungs',            sub: 'bau',           amount: '—', value: 0, color: '#5a2447', colorDark: '#3e1530', height: 14 },
+  { id: 'gemeinde', title: 'Gemeinde',            sub: 'haus',          amount: '—', value: 0, color: '#e88a87', colorDark: '#c66f6c', height: 12 },
+  { id: 'verkehr',  title: 'Verkehrs\u00ADinfra', sub: 'struktur',      amount: '—', value: 0, color: '#b58592', colorDark: '#946a78', height: 12 },
+  { id: 'verwalt',  title: 'Öffentliche',         sub: 'Verwaltung',    amount: '—', value: 0, color: '#b6a786', colorDark: '#968867', height: 10 },
+  { id: 'digital',  title: 'Digitale',            sub: 'Infrastruktur', amount: '—', value: 0, color: '#8095b4', colorDark: '#647997', pattern: 'dots',    height: 10 },
+  { id: 'umwelt',   title: 'Umwelt',              sub: '& Klima',       amount: '—', value: 0, color: '#95a37a', colorDark: '#788664', pattern: 'stripes', height: 10 },
+  { id: 'bildung',  title: 'Bildungs',            sub: 'einrichtungen', amount: '—', value: 0, color: '#88a89a', colorDark: '#6a8c7e', height: 10 },
 ]
 
 /* -------------------------------------------------------------------------- */

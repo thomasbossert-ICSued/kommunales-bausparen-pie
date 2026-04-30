@@ -1,7 +1,27 @@
-# Kommunales Bausparen — Investitionsfeld-Chart
+# Kommunales Bausparen — Rechner
 
-Standalone Next.js-App mit dem 3D-Kuchendiagramm für die kommunale
-Investitionsplanung.
+Vier-Schritte-Berater-Werkzeug für Termine mit Bürgermeistern und Kämmerern.
+Basis: Hirschberg-Pitch (Swiss Life Select).
+
+## Workflow
+
+1. **Bausparrahmen festlegen** (Slider, 0,5 – 50 Mio. €)
+2. **Investitionsfelder zuweisen** (3D-Tortendiagramm + Eingabefelder
+   für Wohnungsbau, Gemeindehaus, Verkehr, Verwaltung, Digital,
+   Umwelt/Klima, Bildung)
+3. **Finanzierungsbedarf konkretisieren** (Zeitpunkt, Laufzeit)
+4. **Vergleich Bauspar vs. Bank** (Tabelle + Zeitstrahl + Delta-Fazit)
+
+Berater-Modus: alle Zinsparameter (Bauspardarlehenszins, Zwischen­finanzierungs-Zins,
+Bankendarlehenszins, Abschlussgebühr) live einstellbar.
+
+## Hinweis zur Genauigkeit
+
+Das Rechenmodell ist eine vereinfachte Demonstration. Die Bank-Berechnung
+trifft die Hirschberg-Vorlage exakt. Die Bauspar-Variante ist im Modell
+um ca. 10 % konservativer angesetzt, weil die echte Bausparkassen-Berechnung
+Anspar- und Zwischenfinanzierungsphase parallel verzahnt. Für verbindliche
+Konditions­zusagen bitte die Bausparkassen-Software nutzen.
 
 ## Stack
 
